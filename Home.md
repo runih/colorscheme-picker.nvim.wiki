@@ -17,6 +17,8 @@ return {
   "runih/colorscheme-picker.nvim",
   dependencies = {
     "nvim-telescope/telescope.nvim",
+    -- Themes
+    'ribru17/bamboo.nvim',
   },
   config = function()
     local ok, colorscheme = pcall(require, "colorscheme-picker")
@@ -26,6 +28,8 @@ return {
     end
     colorscheme.setup({
       default_colorscheme = "bamboo",
+      keymapping = "<leader>cs",
+      default_colorscheme_keymapping = "<leader>CD"
     })
     colorscheme.set_default_colorscheme()
   end,
